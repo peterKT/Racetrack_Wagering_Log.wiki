@@ -1,6 +1,5 @@
 This little system is for all those horse racing fans who like to keep track of their wagering history and find spreadsheets woefully inadequate. With it, you simply click to select several wager parameters like the track, date, distance, type of wager and amount. Then enter the name of the horse and submit. The wager is now part of a permanent record that can be viewed anytime, with the view sortable on several key categories.
 
-
-To set this up, copy the PHP files along with index.html into your /var/www directory. Then create a new database called "bets" in MySQL. Bets needs five tables, as described in the next Wiki page. Most are very simple to set up and can be modified later whenever information needs to be added, removed, or changed.
+To set this up, copy the mysql_connect file into your /var directory. Then copy index.html into /var/www along with the includes folder and the bets folder. Finally, create a new database called "bets" in MySQL. Bets needs five tables, as described in the next Wiki page. Most are very simple to set up and can be modified later whenever information needs to be added, removed, or changed.
 
 Once the tables are populated as described, simply point your Web browswer to localhost.
