@@ -2,3 +2,5 @@ This little system is for all those horse racing fans who like to keep track of 
 
 
 To set this up, copy the PHP files along with index.html into your /var/www directory. Then create a new database called "bets" in MySQL. Bets needs five tables, as described in the next Wiki page. Most are very simple to set up and can be modified later whenever information needs to be added, removed, or changed.
+
+Once the tables are populated as described, simply pont your Web browswer to localhost.
