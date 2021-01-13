@@ -74,7 +74,7 @@ Data Entry: None required.
       | surface  | varchar(12)          | NO   |     | NULL    |                |  
       | type     | varchar(24)          | NO   |     | NULL    |                |  
       | horse    | varchar(24)          | NO   |     | NULL    |                |  
-      | odds_id  | smallint(4) unsigned | 23   |     | NULL    |                |  
+      | odds_id  | smallint(4) unsigned | NO   |     | 23      |                |  
       | play_id  | smallint(4) unsigned | NO   |     | NULL    |                |  
       | finish   | smallint(4) unsigned | NO   |     | NULL    |                |
       | horse2   | varchar(24) unsigned | NO   |     | None    |                |
