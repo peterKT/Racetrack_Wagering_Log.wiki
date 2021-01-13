@@ -8,13 +8,8 @@ You need to create a database called "bets". Then create five tables as describe
 
 The wagers table has significant changes as of January 2021 to accommodate simple two-horse wagers. Two new columns are added (horse2
 and finish2), each with a default value so MySQL does not complain if an entry is submitted for one-horse wagers that don't make use of
-these fields. The odds_id value 23 should actually match an entry in your odds table that says 'Unknown' or something similar. That is, you
-need to create a odds entry 'Unknown', make a note of its odds ID, and enter that value here. This allows for the fact that with exotic
-combination bets, the odds table would have to be huge to represent likely odds and the subsequent drop-down list for these values
-much to cumbersome. So let's just forget about specify exact odds for combo bets and use the 'Unknown' substitute.
-
-Also, the fields for horse2 and finish2 are new and require default values so MySQL doesn't complain when they are left out of
-form submissions for simple one-horse wagers. Horse2 is a text value: 'None'. Finish2 is an integer: 0. 
+these fields. The odds_id default value 23 is likewise new and should actually match an entry in your odds table that says 'Unknown' or something similar. That is, you need to create an odds entry 'Unknown', make a note of its odds ID, and enter that value here. This allows for the fact that with combination bets, the odds table would have to be huge to represent likely odds and the subsequent drop-down list for these values much too cumbersome. So let's just forget about exact odds for combo bets and use the 'Unknown' substitute. The submission
+form for these wagers, in fact, omits mention of odds.
 
 Most are very simple and won't take long to fill up with needed information. Leave the ID fields alone. They are auto_increment fields that get populated automatically. These IDs are needed by the Web site to find the information you store in each table, but otherwise you can ignore any field that has "_id" in it. The largest table is wagers, but that one will be filled up via the Web submit form so it just needs to be created and left alone. I am assuming some basic MySQL database knowledge; you will be using simple insert statements like INSERT INTO table_name(field_name) VALUES('xxx'),('yyy'),('zzz').
 
