@@ -2,4 +2,6 @@ This little system is for all those horse racing fans who like to keep track of 
 
 To set this up, copy the mysql_connect file into your /var directory. Then copy index.html into /var/www along with the includes folder and the bets folder. Finally, create a new database called "bets" in MySQL. Bets needs five tables, as described in the next Wiki page. Most are very simple to set up and can be modified later whenever information needs to be added, removed, or changed.
 
-Once the tables are populated as described, simply point your Web browswer to localhost.
+Once the tables are populated as described, simply point your Web browser to localhost.
+
+Note: Updated in January 2021 to accommodate two-horse wagers with a new submit_exotic_bet Web page and important changes on the other pages.
