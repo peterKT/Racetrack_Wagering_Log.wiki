@@ -5,3 +5,5 @@ To set this up, copy the mysql_connect file into your /var directory and change 
 Once the tables are populated, go to the Web-page text files and make the appropriate changes as described in the Wiki. Certain lists need to reflect the values entered into the database tables, replacing those currently displayed for example purposes. Finally, simply point your Web browser to localhost.
 
 Note: Updated in January 2021 to accommodate two-horse wagers with a new submit_exotic_bet Web page and important changes on the other pages.
+
+Note: Updated in August 2022 to fix the link in the menu for reviewing exotic bets and also add better comments to submit_bets.php.
